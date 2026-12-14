@@ -1,0 +1,485 @@
+/* general */
+
+* {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    margin: 0;
+
+    font-family: Arial, sans-serif;
+
+    background-color: #151515;
+
+    color: #f2f2f2;
+
+    line-height: 1.6;
+}
+
+
+
+/* header */
+
+header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background-color: #0a0a0a;
+
+    position: sticky;
+
+    top: 0;
+
+    z-index: 100;
+}
+
+
+.logo {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 22px;
+
+    font-weight: bold;
+}
+
+
+
+/* navegacion */
+
+nav {
+    display: flex;
+
+    gap: 25px;
+}
+
+
+nav a {
+    color: white;
+
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+
+nav a:hover {
+    color: crimson;
+}
+
+
+
+/* hero o home */
+
+.hero {
+    min-height: 90vh;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 50px;
+
+    padding: 60px 10%;
+}
+
+
+.hero-texto {
+    width: 50%;
+}
+
+
+.hero h1 {
+    font-size: 60px;
+
+    margin-bottom: 10px;
+}
+
+
+.hero h2 {
+    font-size: 26px;
+
+    font-weight: normal;
+
+    color: #bbbbbb;
+}
+
+
+.hero p {
+    font-size: 18px;
+
+    max-width: 600px;
+}
+
+
+.hero-imagen {
+    width: 40%;
+}
+
+
+.hero-imagen img {
+    width: 100%;
+
+    border-radius: 10px;
+}
+
+
+
+/* botones */
+
+.boton {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background-color: crimson;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+
+.boton:hover {
+    background-color: darkred;
+
+    transform: scale(1.05);
+}
+
+
+
+/* secciones */
+
+.seccion {
+    padding: 80px 10%;
+}
+
+
+.seccion h2 {
+    font-size: 36px;
+
+    margin-bottom: 30px;
+}
+
+
+.seccion p {
+    max-width: 900px;
+}
+
+
+.frase-destacada {
+    margin-top: 40px;
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    font-style: italic;
+}
+
+
+
+/* historia */
+
+.historia-contenido {
+    display: grid;
+
+    grid-template-columns: 2fr 1fr;
+
+    gap: 50px;
+}
+
+
+.caracteristicas {
+    background-color: #242424;
+
+    padding: 25px;
+
+    border-radius: 10px;
+}
+
+
+.caracteristicas li {
+    margin-bottom: 10px;
+}
+
+
+
+/* manuales */
+
+.contenedor-tarjetas {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-top: 40px;
+}
+
+
+.tarjeta {
+    background-color: #242424;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+
+.tarjeta:hover {
+    transform: translateY(-8px);
+}
+
+
+.proximamente {
+    color: #999999;
+}
+
+
+
+/* maaps */
+
+.mapa-seccion {
+    text-align: center;
+}
+
+
+.mapa-seccion p {
+    margin-left: auto;
+
+    margin-right: auto;
+}
+
+
+
+/* formulario */
+
+form {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 12px;
+
+    max-width: 600px;
+
+    margin-top: 30px;
+}
+
+
+label {
+    font-weight: bold;
+}
+
+
+input,
+textarea {
+    width: 100%;
+
+    padding: 12px;
+
+    background-color: #242424;
+
+    color: white;
+
+    border: 1px solid #555555;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+textarea {
+    min-height: 150px;
+
+    resize: vertical;
+}
+
+
+button {
+    padding: 12px 20px;
+
+    margin-top: 10px;
+
+    background-color: crimson;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    transition: 0.3s;
+}
+
+
+button:hover {
+    background-color: darkred;
+
+    transform: scale(1.02);
+}
+
+
+
+/* confirmacion, test */
+
+#confirmacion {
+    margin-top: 20px;
+
+    font-weight: bold;
+}
+
+
+
+/* redes, test */
+
+.redes {
+    margin-top: 40px;
+}
+
+
+.redes a {
+    color: crimson;
+
+    margin-right: 20px;
+}
+
+
+
+/* footer, test */
+
+footer {
+    padding: 30px;
+
+    text-align: center;
+
+    background-color: #080808;
+}
+
+
+footer a {
+    color: crimson;
+
+    text-decoration: none;
+}
+
+
+
+/* para tablets. como sabesmos si funca? */
+
+@media (max-width: 900px) {
+
+    .hero {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .hero-texto,
+    .hero-imagen {
+        width: 100%;
+    }
+
+
+    .hero-imagen {
+        max-width: 500px;
+    }
+
+/* veo si se queda */
+    .historia-contenido {
+        grid-template-columns: 1fr;
+    }
+
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+
+/* celus, funca */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+
+    nav {
+        flex-wrap: wrap;
+
+        justify-content: center;
+
+        gap: 12px;
+    }
+
+
+    .hero {
+        padding: 50px 6%;
+    }
+
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+
+    .seccion {
+        padding: 60px 6%;
+    }
+
+
+    .seccion h2 {
+        font-size: 30px;
+    }
+
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+
+    .tarjeta {
+        width: 100%;
+    }
+
+}
